@@ -1,0 +1,18 @@
+{
+  "name": "superpdp-worker",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Background sync worker for SuperPDP",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": {
+    "superpdp-worker": "./bin/run.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.10.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "superpdp-client": "github:lheintzmann1/superpdp-client"
+  }
+}

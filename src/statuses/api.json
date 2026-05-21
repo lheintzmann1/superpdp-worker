@@ -1,0 +1,10 @@
+{
+  "api:uploaded": "Synchronously created upon posting (syntactic checks passed)",
+  "api:invalid": "Error before sending to external access point",
+  "api:validated": "Semantic checks (Schematron) passed",
+  "api:sent": "Transmitted to the other access point",
+  "api:rejected": "Asynchronously rejected by the other access point",
+  "api:received": "Received by another access point (reception mode)",
+  "api:acknowledged": "Acknowledgment received (may contain errors)",
+  "api:accepted": "Acceptance received (no errors)"
+}

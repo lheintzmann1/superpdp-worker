@@ -1,0 +1,23 @@
+{
+  "ppf:validated": "Validated (file dropped)",
+  "ppf:validated-ack": "Validated (acknowledged)",
+  "ppf:validated-ack-error": "Validated (ack error)",
+  "ppf:validated-rejected": "Validated (business rejected)",
+  "ppf:refused": "Refused (file dropped)",
+  "ppf:refused-ack": "Refused (acknowledged)",
+  "ppf:refused-ack-error": "Refused (ack error)",
+  "ppf:refused-rejected": "Refused (business rejected)",
+  "ppf:payment-received": "Payment received (file dropped)",
+  "ppf:payment-received-ack": "Payment received (acknowledged)",
+  "ppf:payment-received-ack-error": "Payment received (ack error)",
+  "ppf:payment-received-rejected": "Payment received (business rejected)",
+  "ppf:rejected": "Rejected (file dropped)",
+  "ppf:rejected-ack": "Rejected (acknowledged)",
+  "ppf:rejected-ack-error": "Rejected (ack error)",
+  "ppf:rejected-rejected": "Rejected (business rejected)",
+  "ppf:flow-1": "Flow 1 (file dropped)",
+  "ppf:flow-1-ack": "Flow 1 (acknowledged)",
+  "ppf:flow-1-ack-error": "Flow 1 (ack error)",
+  "ppf:flow-1-response-ok": "Flow 1 (response ok)",
+  "ppf:flow-1-rejected": "Flow 1 (business rejected)"
+}
