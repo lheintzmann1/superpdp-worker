@@ -1,6 +1,6 @@
-import apiStatuses from "./statuses/api.json" assert { type: "json" };
-import frStatuses from "./statuses/fr.json" assert { type: "json" };
-import ppfStatuses from "./statuses/ppf.json" assert { type: "json" };
+import apiStatuses from "./statuses/api.json" with { type: "json" };
+import frStatuses from "./statuses/fr.json" with { type: "json" };
+import ppfStatuses from "./statuses/ppf.json" with { type: "json" };
 
 /**
  * Status codes that indicate a lifecycle is complete.
